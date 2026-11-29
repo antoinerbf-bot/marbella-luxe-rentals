@@ -7,7 +7,6 @@ import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { MobileDrawer } from './components/MobileDrawer';
 import { ServiceDetailModal } from './components/ServiceDetailModal';
-import { LiveConciergeNotifications } from './components/LiveConciergeNotifications';
 import { MoroccoUniversePage } from './components/MoroccoUniversePage';
 import { ServicePage } from './components/ServicePage';
 import { MarbellaMijasSection } from './components/MarbellaMijasSection';
@@ -80,18 +79,6 @@ export function App() {
 
       {/* Floating WhatsApp Action Button */}
       <FloatingWhatsApp />
-
-      {/* Live Concierge Dynamic Toast Notifications */}
-      <LiveConciergeNotifications
-        onNavigateMorocco={() => {
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-        onNavigateChef={() => {
-          const el = document.getElementById('chef');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }}
-      />
 
       {/* Mobile Drawer Menu */}
       <MobileDrawer
