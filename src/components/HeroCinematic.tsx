@@ -281,7 +281,7 @@ export const HeroCinematic: React.FC<HeroCinematicProps> = ({ onSelectService })
         <div className="w-full h-px bg-gradient-to-r from-[#f1d291]/50 via-[#f1d291]/25 to-transparent mb-4" />
 
         {/* Dock unifié des 4 Prestations (1 seul bandeau vitré fluide et épuré) */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 rounded-2xl overflow-hidden bg-[#0a151a]/70 backdrop-blur-xl border border-[#f1d291]/25 shadow-[0_15px_40px_rgba(0,0,0,0.5)]">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
           {servicesData.map((service, index) => (
             <div
               key={service.id}
@@ -293,25 +293,23 @@ export const HeroCinematic: React.FC<HeroCinematicProps> = ({ onSelectService })
                   onSelectService(service.id);
                 }
               }}
-              className={`group cursor-pointer p-3.5 sm:p-4 lg:px-6 lg:py-4.5 transition-all duration-300 flex items-center justify-between gap-3 hover:bg-white/[0.06] ${
-                index !== 0 ? 'border-t sm:border-t-0 lg:border-l border-[#f1d291]/15' : ''
-              } ${index % 2 !== 0 ? 'border-l border-[#f1d291]/15' : ''}`}
+className="group cursor-pointer rounded-2xl sm:rounded-3xl border border-white/80 bg-gradient-to-br from-[#fffaf2]/98 via-[#f5eadb]/96 to-[#ead8c2]/96 backdrop-blur-xl p-3.5 sm:p-4 lg:px-5 lg:py-5 shadow-[0_12px_34px_rgba(36,24,17,0.22)] hover:-translate-y-1.5 hover:shadow-[0_20px_42px_rgba(36,24,17,0.3)] hover:border-white transition-all duration-300 flex items-center justify-between gap-3"
             >
               <div className="flex items-center gap-3 min-w-0">
-                <div className="text-[#f1d291] group-hover:text-white transition-colors duration-300 shrink-0">
+                <div className="text-[#a96e4c] group-hover:text-[#76503b] transition-colors duration-300 shrink-0">
                   {service.icon}
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#edd088]/80 truncate">
+                  <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#987451] truncate">
                     {service.number} · {service.subtitle}
                   </p>
-                  <h2 className="font-serif text-sm sm:text-[17px] font-medium text-white group-hover:text-[#f4dfa5] transition-colors truncate mt-0.5">
+                  <h2 className="font-serif text-sm sm:text-[17px] font-medium text-[#49382d] group-hover:text-[#a9684c] transition-colors truncate mt-0.5">
                     {service.title}
                   </h2>
                 </div>
               </div>
 
-              <ArrowRight className="w-3.5 h-3.5 text-[#f1d291]/70 group-hover:text-[#f1d291] shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#a9684c]/75 group-hover:text-[#8f5038] shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
             </div>
           ))}
         </div>

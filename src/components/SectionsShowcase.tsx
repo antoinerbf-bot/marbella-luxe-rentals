@@ -412,9 +412,9 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
             loading="lazy"
           />
           {/* Deep Dark Velvet Gradient Overlay for 100% legibility */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#09151b]/96 via-[#0e1f27]/93 to-[#071116]/97 pointer-events-none" />
-          <div className="absolute inset-0 bg-[#09151b]/45 pointer-events-none backdrop-blur-[2px]" />
-          <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-[#0c181c] to-transparent pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#493326]/78 via-[#76513a]/62 to-[#493326]/78 pointer-events-none" />
+          <div className="absolute inset-0 bg-[#76513a]/18 pointer-events-none backdrop-blur-[1px]" />
+          <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-[#493326]/35 to-transparent pointer-events-none" />
         </div>
 
         <div className="relative z-10 max-w-[1440px] mx-auto grid lg:grid-cols-[1.2fr_0.8fr] gap-12 items-center">
@@ -460,11 +460,11 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
           </div>
 
           {/* Quick Contact Card */}
-          <div className="bg-[#172830]/90 border border-gold-border/40 rounded-3xl p-7 sm:p-9 shadow-2xl backdrop-blur-md">
-            <h3 className="font-serif text-2xl text-white font-semibold mb-1.5">
+          <div className="bg-[#fffaf3]/95 border border-[#dfcfba] rounded-3xl p-7 sm:p-9 shadow-[0_22px_55px_rgba(42,27,18,0.24)] backdrop-blur-md">
+            <h3 className="font-serif text-2xl text-[#49382d] font-semibold mb-1.5">
               Demande d'accompagnement
             </h3>
-            <p className="text-xs text-white/70 mb-6">
+            <p className="text-xs text-[#756253] mb-6">
               Remplissez ce formulaire et Solveig vous recontactera personnellement dans les meilleurs délais.
             </p>
 
@@ -476,34 +476,34 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
               className="space-y-4"
             >
               <div>
-                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#edd088] mb-1">
+                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#986247] mb-1">
                   Nom & Prénom
                 </label>
                 <input
                   type="text"
                   required
                   placeholder="ex: Jean de Montmirail"
-                  className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-[#edd088]"
+                  className="w-full rounded-xl bg-white border border-[#dfcfba] px-4 py-3 text-sm text-[#49382d] placeholder-[#a99582] focus:outline-none focus:border-[#a9684c]"
                 />
               </div>
 
               <div>
-                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#edd088] mb-1">
+                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#986247] mb-1">
                   Numéro de Téléphone / WhatsApp
                 </label>
                 <input
                   type="tel"
                   required
                   placeholder="+33 6 00 00 00 00"
-                  className="w-full rounded-xl bg-black/40 border border-white/15 px-4 py-3 text-sm text-white placeholder-white/30 focus:outline-none focus:border-[#edd088]"
+                  className="w-full rounded-xl bg-white border border-[#dfcfba] px-4 py-3 text-sm text-[#49382d] placeholder-[#a99582] focus:outline-none focus:border-[#a9684c]"
                 />
               </div>
 
               <div>
-                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#edd088] mb-1">
+                <label className="block text-[10px] font-bold tracking-widest uppercase text-[#986247] mb-1">
                   Nature de votre demande
                 </label>
-                <select className="w-full rounded-xl bg-[#122026] border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#edd088]">
+                <select className="w-full rounded-xl bg-white border border-[#dfcfba] px-4 py-3 text-sm text-[#49382d] focus:outline-none focus:border-[#a9684c]">
                   <option value="chef">Chef à domicile privé (dîner / séjour)</option>
                   <option value="gestion">Gestion de propriété (Marbella / Mijas)</option>
                   <option value="conciergerie">Conciergerie privée & Lifestyle</option>
@@ -514,7 +514,7 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
 
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#c29a52] to-[#edd088] text-black font-semibold text-sm py-3.5 px-6 shadow-lg shadow-gold/25 hover:scale-[1.01] transition-all"
+                className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#a9684c] to-[#c88762] text-white font-semibold text-sm py-3.5 px-6 shadow-lg shadow-gold/25 hover:scale-[1.01] transition-all"
               >
                 <span>Envoyer ma demande confidentielle</span>
                 <ArrowRight className="w-4 h-4" />

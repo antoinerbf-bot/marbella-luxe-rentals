@@ -65,10 +65,10 @@ export const AboutSection: React.FC = () => {
   ];
 
   return (
-    <section id="about" className="relative px-5 py-20 sm:px-8 lg:px-12 bg-[#0e1a1f] text-white overflow-hidden">
+    <section id="about" className="relative px-5 py-20 sm:px-8 lg:px-12 bg-[#f5ecdf] text-[#49382d] overflow-hidden">
       {/* Background radial luxury glows */}
-      <div className="absolute top-1/4 -left-40 w-96 h-96 bg-[#c29a52]/10 rounded-full blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-1/4 -right-40 w-96 h-96 bg-[#c29a52]/10 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 -left-40 w-96 h-96 bg-[#c47b58]/14 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute bottom-1/4 -right-40 w-96 h-96 bg-[#c47b58]/14 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-[1400px] mx-auto">
         {/* Editorial 2-Column: Minimalist Story & Palace Villa Visual */}
@@ -76,55 +76,55 @@ export const AboutSection: React.FC = () => {
           
           {/* Left: Refined, Light, Elegant Manifesto (7 Cols) */}
           <div className="lg:col-span-7 space-y-6">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold-border/40 bg-[#c29a52]/10 text-[#fbe8b5] text-[10px] sm:text-[11px] font-bold tracking-[0.25em] uppercase">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#d6bea4] bg-white/65 text-[#986247] text-[10px] sm:text-[11px] font-bold tracking-[0.25em] uppercase">
               <Sparkles className="w-3.5 h-3.5 text-[#edd088]" />
               Héritage & Savoir-Faire
             </span>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium leading-[1.08] text-white">
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium leading-[1.08] text-[#49382d]">
               Trente ans d’exigence. <br />
-              <span className="italic text-[#edd088]">Une présence confidentielle.</span>
+              <span className="italic text-[#a9684c]">Une présence confidentielle.</span>
             </h2>
 
-            <p className="text-sm sm:text-base text-white/85 leading-relaxed font-light">
-              Des prestigieuses maisons étoilées parisiennes (Michel Rostang 2★ Michelin) aux distinctions du <span className="text-[#fbe8b5] font-medium">Guide Michelin (Bib Gourmand)</span> et de <span className="text-[#fbe8b5] font-medium">Gault & Millau (2 Toques)</span>, Dominique et Solveig Hybord cultivent depuis plus de trois décennies un dévouement absolu au service d'hôtes exigeants.
+            <p className="text-sm sm:text-base text-[#6f5d4e] leading-relaxed font-light">
+              Des prestigieuses maisons étoilées parisiennes (Michel Rostang 2★ Michelin) aux distinctions du <span className="text-[#986247] font-medium">Guide Michelin (Bib Gourmand)</span> et de <span className="text-[#986247] font-medium">Gault & Millau (2 Toques)</span>, Dominique et Solveig Hybord cultivent depuis plus de trois décennies un dévouement absolu au service d'hôtes exigeants.
             </p>
 
-            <p className="text-sm sm:text-base text-white/75 leading-relaxed font-light">
+            <p className="text-sm sm:text-base text-[#806b59] leading-relaxed font-light">
               Aujourd’hui installés entre Marbella et Mijas, ils orchestrent pour les propriétaires de domaines privés une intendance irréprochable, une conciergerie privée 7/7 et des expériences gastronomiques exclusives dans l’intimité de leur villa.
             </p>
 
             {/* 3 Minimalist Prestige Badges */}
             <div className="grid sm:grid-cols-3 gap-3 pt-2">
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10">
-                <div className="flex items-center gap-2 text-[#edd088] mb-1">
+              <div className="p-4 rounded-2xl bg-white/75 border border-[#dfcfba]">
+                <div className="flex items-center gap-2 text-[#a9684c] mb-1">
                   <Award className="w-4 h-4" />
-                  <span className="font-serif text-lg font-bold text-white">30+ Ans</span>
+                  <span className="font-serif text-lg font-bold text-[#49382d]">30+ Ans</span>
                 </div>
-                <p className="text-[11px] text-white/70 leading-snug">Au sommet de la gastronomie et de l’hôtellerie de luxe.</p>
+                <p className="text-[11px] text-[#806b59] leading-snug">Au sommet de la gastronomie et de l’hôtellerie de luxe.</p>
               </div>
 
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10">
-                <div className="flex items-center gap-2 text-[#edd088] mb-1">
+              <div className="p-4 rounded-2xl bg-white/75 border border-[#dfcfba]">
+                <div className="flex items-center gap-2 text-[#a9684c] mb-1">
                   <Star className="w-4 h-4" />
-                  <span className="font-serif text-lg font-bold text-white">Michelin</span>
+                  <span className="font-serif text-lg font-bold text-[#49382d]">Michelin</span>
                 </div>
-                <p className="text-[11px] text-white/70 leading-snug">Distinction Bib Gourmand & 2 Toques Gault & Millau.</p>
+                <p className="text-[11px] text-[#806b59] leading-snug">Distinction Bib Gourmand & 2 Toques Gault & Millau.</p>
               </div>
 
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10">
-                <div className="flex items-center gap-2 text-[#edd088] mb-1">
+              <div className="p-4 rounded-2xl bg-white/75 border border-[#dfcfba]">
+                <div className="flex items-center gap-2 text-[#a9684c] mb-1">
                   <ShieldCheck className="w-4 h-4" />
-                  <span className="font-serif text-lg font-bold text-white">Discrétion</span>
+                  <span className="font-serif text-lg font-bold text-[#49382d]">Discrétion</span>
                 </div>
-                <p className="text-[11px] text-white/70 leading-snug">Confidentialité absolue et rigueur de service 7j/7.</p>
+                <p className="text-[11px] text-[#806b59] leading-snug">Confidentialité absolue et rigueur de service 7j/7.</p>
               </div>
             </div>
           </div>
 
           {/* Right: Palace Architectural Visual with Clean Floating Card (5 Cols) */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-3xl overflow-hidden border border-gold-border/40 shadow-2xl bg-black/40">
+            <div className="relative rounded-3xl overflow-hidden border border-[#d8c4ad] shadow-[0_18px_48px_rgba(93,66,46,0.16)] bg-black/40">
               <div className="relative h-[280px] sm:h-[440px] overflow-hidden">
                 <img
                   src="/about-villa-charm.jpg"
@@ -156,17 +156,17 @@ export const AboutSection: React.FC = () => {
         </div>
 
         {/* Press Mentions: Sleek Horizontal Showcase with Parallax Cards */}
-        <div className="pt-12 border-t border-white/10">
+        <div className="pt-12 border-t border-[#dfcfba]">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#edd088] flex items-center gap-2">
+              <span className="text-[10px] font-bold uppercase tracking-[0.25em] text-[#a9684c] flex items-center gap-2">
                 <Newspaper className="w-3.5 h-3.5 text-[#e5a872]" />
                 Archives & Reconnaissance Presse
               </span>
-              <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-white font-medium mt-1">
+              <h3 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#49382d] font-medium mt-1">
                 Trente Ans de Gastronomie dans la Presse
               </h3>
-              <p className="text-xs sm:text-sm text-white/70 mt-1 max-w-xl">
+              <p className="text-xs sm:text-sm text-[#806b59] mt-1 max-w-xl">
                 Articles authentiques consacrés au parcours d'excellence de Dominique et Solveig Hybord. Faites défiler horizontalement pour feuilleter les publications originales.
               </p>
             </div>
@@ -205,7 +205,7 @@ export const AboutSection: React.FC = () => {
               <div
                 key={index}
                 onClick={() => setSelectedArticle(article)}
-                className="group relative cursor-pointer w-[270px] sm:w-[320px] shrink-0 rounded-3xl bg-gradient-to-b from-[#16272e] to-[#0e191d] border border-white/15 p-4 hover:border-[#edd088] hover:shadow-[0_20px_45px_rgba(241,210,145,0.2)] hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between snap-start"
+                className="group relative cursor-pointer w-[270px] sm:w-[320px] shrink-0 rounded-3xl bg-[#fffaf3] border border-[#dfcfba] p-4 hover:border-[#bd8d70] hover:shadow-[0_20px_45px_rgba(93,66,46,0.15)] hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between snap-start"
               >
                 {/* Vertical Magazine Card Header */}
                 <div>
@@ -243,12 +243,12 @@ export const AboutSection: React.FC = () => {
                     </div>
                   </div>
 
-                  <p className="text-xs text-white/70 line-clamp-3 leading-relaxed italic px-1">
+                  <p className="text-xs text-[#756253] line-clamp-3 leading-relaxed italic px-1">
                     {article.snippet}
                   </p>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-semibold text-[#edd088] px-1">
+                <div className="mt-4 pt-3 border-t border-[#e3d5c5] flex items-center justify-between text-[11px] font-semibold text-[#a9684c] px-1">
                   <span>Feuilleter le scan original</span>
                   <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </div>
@@ -297,7 +297,7 @@ export const AboutSection: React.FC = () => {
                 />
               </div>
 
-              <div className="p-4 rounded-2xl bg-white/5 border border-white/10">
+<div className="p-4 rounded-2xl bg-white/5 border border-white/10">
                 <p className="text-xs sm:text-sm text-white/90 leading-relaxed italic">
                   {selectedArticle.snippet}
                 </p>
