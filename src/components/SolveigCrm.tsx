@@ -97,11 +97,15 @@ const todayIso = () => {
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 };
 
+const MONTH_SHORT = [
+  'Janv.', 'Fév.', 'Mars', 'Avr.', 'Mai', 'Juin',
+  'Juil.', 'Août', 'Sept.', 'Oct.', 'Nov.', 'Déc.',
+];
 const formatDateFr = (iso: string) => {
   if (!iso) return '—';
   const [y, m, d] = iso.split('-').map(Number);
   if (!y || !m || !d) return iso;
-  return `${d} ${MONTH_NAMES[m - 1]?.slice(0, 4) || m}. ${y}`;
+  return `${d} ${MONTH_SHORT[m - 1] || m} ${y}`;
 };
 
 const formatCurrency = (val: number) =>
@@ -1325,15 +1329,15 @@ export const SolveigCrm: React.FC = () => {
                     type="button"
                     className="sv-crm-btn sv-crm-btn--danger"
                     onClick={() => {
-                      if (window.confirm('Réinitialiser toutes les données avec les exemples de démonstration ?')) {
+                      if (window.confirm('Effacer toutes les données du CRM et repartir à zéro ?')) {
                         const fresh = createInitialCrmState();
                         setState(fresh);
                         setPinDraft(fresh.settings.pin);
-                        notify('Données de démonstration restaurées.');
+                        notify('CRM remis à zéro.');
                       }
                     }}
                   >
-                    <RotateCcw size={15} /> Réinitialiser la démo
+                    <RotateCcw size={15} /> Tout remettre à zéro
                   </button>
                 </div>
               </section>
