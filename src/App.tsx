@@ -1,103 +1,33 @@
-import React, { useState } from 'react';
-import { Header } from './components/Header';
-import { HeroCinematic } from './components/HeroCinematic';
-import { SectionsShowcase } from './components/SectionsShowcase';
-import { AboutSection } from './components/AboutSection';
-import { Footer } from './components/Footer';
-import { FloatingWhatsApp } from './components/FloatingWhatsApp';
-import { MobileDrawer } from './components/MobileDrawer';
-import { ServiceDetailModal } from './components/ServiceDetailModal';
+import React, { useEffect, useState } from 'react';
+import { AlmarisHome } from './components/AlmarisHome';
+import { SeoLandingPage, getSeoPage } from './components/SeoPages';
 import { MoroccoUniversePage } from './components/MoroccoUniversePage';
 import { ServicePage } from './components/ServicePage';
-import { MarbellaMijasSection } from './components/MarbellaMijasSection';
+import { ServiceId, isServiceId } from './lib/site';
 
 export function App() {
   const [currentUniverse, setCurrentUniverse] = useState<'marbella' | 'maroc'>('marbella');
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [activeServiceId, setActiveServiceId] = useState<string | null>(null);
+  const [activeServiceId, setActiveServiceId] = useState<ServiceId | null>(null);
+  const [path, setPath] = useState(() => window.location.pathname);
 
-  // If user is exploring a dedicated Service Page (full page view)
-  if (activeServiceId) {
-    return (
-      <ServicePage
-        serviceId={activeServiceId}
-        onBack={() => {
-          setActiveServiceId(null);
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-    );
+  useEffect(() => {
+    const updatePath = () => setPath(window.location.pathname);
+    window.addEventListener('popstate', updatePath);
+    return () => window.removeEventListener('popstate', updatePath);
+  }, []);
+
+  const seoPage = getSeoPage(path);
+  if (seoPage) return <SeoLandingPage page={seoPage} />;
+
+  if (activeServiceId && isServiceId(activeServiceId)) {
+    return <ServicePage serviceId={activeServiceId} onBack={() => { setActiveServiceId(null); window.history.replaceState(null, '', window.location.pathname + window.location.search); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />;
   }
 
-  // If user is exploring the dedicated Moroccan Universe
   if (currentUniverse === 'maroc') {
-    return (
-      <MoroccoUniversePage
-        onBackToCostaDelSol={() => {
-          setCurrentUniverse('marbella');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-    );
+    return <MoroccoUniversePage onBackToCostaDelSol={() => { setCurrentUniverse('marbella'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />;
   }
 
-  // Costa del Sol Universe (Marbella & Mijas)
-  return (
-    <div className="min-h-screen bg-[#15262c] text-white flex flex-col selection:bg-[#c29a52]/40 selection:text-white">
-      {/* Top Header */}
-      <Header
-        onOpenMobileMenu={() => setMobileMenuOpen(true)}
-        onOpenMoroccoUniverse={() => {
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-
-      {/* Hero Cinematic Section */}
-      <HeroCinematic
-        onSelectService={(serviceId) => setActiveServiceId(serviceId)}
-      />
-
-      {/* Dedicated Marbella, Mijas & Costa del Sol Section */}
-      <MarbellaMijasSection />
-
-      {/* Showcase and Content Sections (Services, Chef, Contact) */}
-      <SectionsShowcase
-        onSelectService={(serviceId) => setActiveServiceId(serviceId)}
-      />
-
-      {/* About Us & Dominique Hybord Legacy Section */}
-      <AboutSection />
-
-      {/* Footer */}
-      <Footer
-        onOpenMorocco={() => {
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-
-      {/* Floating WhatsApp Action Button */}
-      <FloatingWhatsApp />
-
-      {/* Mobile Drawer Menu */}
-      <MobileDrawer
-        isOpen={mobileMenuOpen}
-        onClose={() => setMobileMenuOpen(false)}
-        onOpenMorocco={() => {
-          setMobileMenuOpen(false);
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-
-      {/* Interactive Service Detail Modal */}
-      <ServiceDetailModal
-        serviceId={activeServiceId}
-        onClose={() => setActiveServiceId(null)}
-      />
-    </div>
-  );
+  return <AlmarisHome onSelectService={(serviceId) => setActiveServiceId(serviceId as ServiceId)} onOpenMorocco={() => { setCurrentUniverse('maroc'); window.scrollTo({ top: 0, behavior: 'smooth' }); }} />;
 }
 
 export default App;

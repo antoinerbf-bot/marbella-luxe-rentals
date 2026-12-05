@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import './SolveigExperience.css';
 import {
   ArrowLeft,
   Check,
@@ -507,7 +508,7 @@ export const ServicePage: React.FC<ServicePageProps> = ({ serviceId, onBack }) =
   const whatsappUrl = `https://wa.me/34623626724?text=${encodeURIComponent(content.whatsappMessage)}`;
 
   return (
-    <div className="min-h-screen bg-[#111f25] text-white selection:bg-[#c29a52]/40 selection:text-white">
+    <div className="solveig-service-page min-h-screen bg-[#111f25] text-white selection:bg-[#c29a52]/40 selection:text-white">
       {/* STICKY TOP NAVIGATION BAR */}
       <nav className="sticky top-0 z-50 bg-[#0e1a1f]/95 backdrop-blur-md border-b border-gold-border/20 py-3.5 px-4 sm:px-8 lg:px-12 transition-all">
         <div className="max-w-[1560px] mx-auto flex items-center justify-between">
@@ -643,9 +644,8 @@ export const ServicePage: React.FC<ServicePageProps> = ({ serviceId, onBack }) =
         </div>
       </section>
 
-      {/* SECTIONS DETAILS (Hidden on concierge-services where content stops under CTAs) */}
-      {serviceId !== 'concierge-services' ? (
-        <>
+      {/* Shared detail sections use each service's existing content data. */}
+      <>
           {/* 4 CORE PILLARS / PRESTIGE DETAILS */}
           <section className="py-20 px-4 sm:px-8 lg:px-12 bg-[#0c171b]">
         <div className="max-w-[1400px] mx-auto">
@@ -893,37 +893,6 @@ export const ServicePage: React.FC<ServicePageProps> = ({ serviceId, onBack }) =
         </div>
       </section>
       </>
-      ) : (
-      /* MINIMALIST CLEAN SECTION FOR CONCIERGE SERVICES (All pillars & sections below WhatsApp CTA removed) */
-      <section className="py-14 px-4 sm:px-8 lg:px-12 bg-[#0c171b] border-t border-white/10 text-center">
-        <div className="max-w-2xl mx-auto space-y-6">
-          <p className="text-xs sm:text-sm text-white/70 font-light">
-            Solveig’s Prestige Services · Présence confidentielle et discrète à Marbella & Mijas
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button
-              onClick={onBack}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-white/20 bg-white/5 hover:bg-white/10 text-white font-medium text-xs sm:text-sm transition-all"
-            >
-              <ArrowLeft className="w-4 h-4 text-[#edd088]" />
-              <span>Retour à l’accueil</span>
-            </button>
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#25D366] text-black font-semibold text-xs sm:text-sm shadow-lg hover:scale-105 active:scale-95 transition-all"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>WhatsApp : +34 623 626 724</span>
-            </a>
-          </div>
-          <p className="pt-4 text-[11px] text-white/40">
-            © 2026 Solveig’s Prestige Services. Tous droits réservés.
-          </p>
-        </div>
-      </section>
-      )}
 
       {/* LIGHTBOX MODAL */}
       {lightboxImg && (
