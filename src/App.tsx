@@ -3,6 +3,7 @@ import { AlmarisHome } from './components/AlmarisHome';
 import { SeoLandingPage, getSeoPage } from './components/SeoPages';
 import { MoroccoUniversePage } from './components/MoroccoUniversePage';
 import { ServicePage } from './components/ServicePage';
+import { SolveigCrm } from './components/SolveigCrm';
 import { ServiceId, isServiceId } from './lib/site';
 
 export function App() {
@@ -15,6 +16,10 @@ export function App() {
     window.addEventListener('popstate', updatePath);
     return () => window.removeEventListener('popstate', updatePath);
   }, []);
+
+  if (path.replace(/\/$/, '').toLowerCase() === '/crm') {
+    return <SolveigCrm />;
+  }
 
   const seoPage = getSeoPage(path);
   if (seoPage) return <SeoLandingPage page={seoPage} />;
