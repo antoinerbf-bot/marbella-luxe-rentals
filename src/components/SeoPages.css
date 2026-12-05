@@ -2,3 +2,132 @@
 @media(max-width:850px){.seo-header{height:80px;padding:0 5%}.seo-header nav{gap:16px}.seo-header nav a{font-size:9px}.seo-header-contact{padding:11px 14px;font-size:9px}.seo-hero{grid-template-columns:1fr}.seo-hero-copy{padding:50px 8% 47px}.seo-breadcrumb{margin-bottom:36px}.seo-hero-image{min-height:430px}.seo-story,.seo-process,.seo-faq{grid-template-columns:1fr;gap:32px;padding:78px 8%}.seo-highlights{margin:0 8% 75px;padding:28px 2%}.seo-recognition{margin:0 8% 75px;padding:28px}.seo-area-list,.seo-related{padding-left:8%;padding-right:8%}.seo-related>div{grid-template-columns:repeat(2,1fr)}.seo-cta{padding:75px 8%}.seo-footer{padding:38px 6%;grid-template-columns:1fr 1fr}.seo-footer>div{grid-column:1/-1;justify-content:flex-start}}
 @media(max-width:560px){.seo-header{height:74px}.seo-brand span{font-size:22px}.seo-brand small{font-size:7px}.seo-header nav{display:none}.seo-header-contact{padding:10px 12px;font-size:8px;gap:6px}.seo-hero-copy{padding:35px 7% 36px}.seo-breadcrumb{font-size:7px;margin-bottom:31px}.seo-hero h1{font-size:52px}.seo-lead{font-size:12px}.seo-actions{gap:15px}.seo-hero-image{min-height:330px}.seo-story,.seo-process,.seo-faq{padding:62px 7%}.seo-story-heading h2,.seo-process-heading h2,.seo-faq h2{font-size:48px}.seo-story-copy p{font-size:12px;line-height:1.9}.seo-highlights{grid-template-columns:1fr;margin:0 7% 62px;padding:18px 0}.seo-highlights article{padding:19px 10px}.seo-highlights article+article{border-left:0;border-top:1px solid #d8d0c2}.seo-recognition{margin:0 7% 62px;padding:25px 20px;display:grid;grid-template-columns:1fr 1fr}.seo-recognition>span,.seo-recognition small{grid-column:1/-1}.seo-recognition strong{font-size:21px}.seo-recognition strong i{margin:0 3px}.seo-area-list,.seo-related{padding:62px 7%}.seo-area-list>div{gap:7px}.seo-area-list>div span{font-size:9px;padding:9px 11px}.seo-related>div{grid-template-columns:1fr}.seo-related>div>a{min-height:128px}.seo-cta{padding:62px 7%}.seo-cta h2{font-size:53px}.seo-footer{grid-template-columns:1fr;padding:34px 7%}.seo-footer>div{grid-column:1;justify-content:flex-start}.seo-footer>small{grid-column:1}.seo-footer>p{margin:0}}
 @media(prefers-reduced-motion:reduce){.seo-button-primary,.seo-related>div>a{transition:none}}
+
+/* Rich SEO sections on /a-propos */
+.seo-about-pillars,
+.seo-about-territory {
+  padding: 90px 12%;
+}
+.seo-about-pillars {
+  background: #f5f1e9;
+}
+.seo-about-territory {
+  background: #ece5d8;
+}
+.seo-pillars-head {
+  max-width: 760px;
+  margin-bottom: 44px;
+}
+.seo-pillars-head h2 {
+  font: 400 clamp(38px, 4.6vw, 62px)/1 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -.02em;
+  margin: 0;
+  color: var(--sp-ink);
+}
+.seo-pillars-head h2 em {
+  color: #a8795a;
+  font-style: italic;
+}
+.seo-territory-intro {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #64675f;
+}
+.seo-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.seo-pillars-grid article {
+  background: #fbf8f2;
+  border: 1px solid #dcd3c4;
+  border-radius: 14px;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+}
+.seo-pillars-grid article > span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  color: #9b744c;
+}
+.seo-pillars-grid article h3 {
+  font: 500 28px/1.1 'Cormorant Garamond', Georgia, serif;
+  margin: 12px 0 10px;
+  color: var(--sp-ink);
+}
+.seo-pillars-grid article p {
+  font-size: 12.5px;
+  line-height: 1.85;
+  color: #63665e;
+  margin: 0 0 18px;
+}
+.seo-pillars-grid article a {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: #1d3c3b;
+}
+.seo-pillars-grid article a:hover {
+  color: #a8795a;
+}
+.seo-territory-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.seo-territory-columns > div {
+  background: #f7f3eb;
+  border: 1px solid #d9cfbe;
+  border-radius: 14px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+}
+.seo-territory-columns h3 {
+  font: 500 26px/1.1 'Cormorant Garamond', Georgia, serif;
+  margin: 0 0 10px;
+  color: var(--sp-ink);
+}
+.seo-territory-columns p {
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #63665e;
+  margin: 0 0 18px;
+}
+.seo-territory-links {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #e2d9c9;
+}
+.seo-territory-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1d3c3b;
+}
+.seo-territory-links a:hover {
+  color: #a8795a;
+}
+@media (max-width: 850px) {
+  .seo-about-pillars,
+  .seo-about-territory {
+    padding: 68px 8%;
+  }
+  .seo-pillars-grid,
+  .seo-territory-columns {
+    grid-template-columns: 1fr;
+  }
+}

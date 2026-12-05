@@ -17,9 +17,14 @@ try {
     const markup = renderToString(React.createElement(SeoLandingPage, { page }));
     const descriptionTag = `<meta name="description" content="${escapeAttribute(page.description)}" />`;
     const titleTag = `<title>${escapeText(page.title)}</title>`;
+    const canonicalUrl = `https://solveigconciergerie.com${page.path}`;
+    const ogImage = `https://solveigconciergerie.com${page.image}`;
     const html = template
       .replace(/<title>[\s\S]*?<\/title>/, titleTag)
-      .replace(/<meta name="description"[^>]*>/, `${descriptionTag}\n    <meta property="og:title" content="${escapeAttribute(page.title)}" />\n    <meta property="og:description" content="${escapeAttribute(page.description)}" />\n    <meta property="og:type" content="website" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${escapeAttribute(page.title)}" />\n    <meta name="twitter:description" content="${escapeAttribute(page.description)}" />`)
+      .replace(
+        /<meta name="description"[^>]*>/,
+        `${descriptionTag}\n    <link rel="canonical" href="${canonicalUrl}" />\n    <meta property="og:url" content="${canonicalUrl}" />\n    <meta property="og:title" content="${escapeAttribute(page.title)}" />\n    <meta property="og:description" content="${escapeAttribute(page.description)}" />\n    <meta property="og:type" content="website" />\n    <meta property="og:image" content="${ogImage}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${escapeAttribute(page.title)}" />\n    <meta name="twitter:description" content="${escapeAttribute(page.description)}" />`
+      )
       .replace('<div id="root"></div>', `<div id="root">${markup}</div>`);
     const routeDir = path.join(rootDir, 'dist', page.path.slice(1));
     await mkdir(routeDir, { recursive: true });
