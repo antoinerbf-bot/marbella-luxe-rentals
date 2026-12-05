@@ -52,7 +52,7 @@ const diningFormats = [
   { title:'Dîner gastronomique', subtitle:'Un menu dégustation en terrasse', text:'Un dîner en quatre ou cinq temps, dressé minute. Les accords mets et vins peuvent être évoqués lors de la préparation.', guests:'6 à 15 convives', image:culinaryImages[1] },
   { title:'Déjeuner méditerranéen', subtitle:'La fraîcheur au bord de la piscine', text:'Poissons et produits de saison, préparés à la plancha pour un repas généreux et décontracté.', guests:'6 à 20 convives', image:culinaryImages[7] },
   { title:'Cocktail & réception', subtitle:'Pour les célébrations privées', text:'Bouchées salées et sucrées, service au plateau et organisation adaptée à votre événement.', guests:'10 à 35 convives', image:culinaryImages[3] },
-  { title:'Chef résident', subtitle:'Le plaisir d’être reçu chez soi', text:'Une organisation de repas sur plusieurs jours, à définir selon votre séjour et les disponibilités du chef.', guests:'Sur proposition personnalisée', image:'/chef-villa-gastro.jpg' },
+  { title:'Chef résident', subtitle:'Le plaisir d’être reçu chez soi', text:'Une organisation de repas sur plusieurs jours, à définir selon votre séjour et les disponibilités du chef.', guests:'Sur proposition personnalisée', image:'/chef-dominique-cepes.jpg', objectPosition:'center 20%' },
 ];
 
 const fadeUp = {
@@ -233,7 +233,7 @@ export const AlmarisHome: React.FC<AlmarisHomeProps> = ({onSelectService,onOpenM
         <section className="solveig-formats-section">
           <div className="solveig-editorial-heading"><p className="solveig-overline">FORMATS DE TABLE</p><h2>Des moments<br/><em>à votre mesure.</em></h2><p>Le Chef Dominique Hybord prépare le repas dans votre villa. Le menu et le déroulé se définissent avec vous selon l’occasion, les convives et la disponibilité.</p></div>
           <div className="solveig-format-grid">{diningFormats.map((format,index)=><article key={format.title} className="solveig-format-card">
-            <div className="solveig-format-photo"><img src={format.image} alt={format.title} loading="lazy"/><span>0{index+1}</span></div>
+            <div className="solveig-format-photo"><img src={format.image} alt={format.title} loading="lazy" style={'objectPosition' in format && format.objectPosition ? {objectPosition:format.objectPosition} : undefined}/><span>0{index+1}</span></div>
             <div className="solveig-format-copy"><small>{format.guests}</small><h3>{format.title}</h3><b>{format.subtitle}</b><p>{format.text}</p></div>
           </article>)}</div>
           <p className="solveig-format-note">Nombre de convives, date, menu et modalités à confirmer avec Solveig avant chaque prestation.</p>
