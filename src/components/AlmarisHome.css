@@ -796,3 +796,11 @@
 .solveig-home .solveig-press-card {
   box-shadow: 0 10px 28px rgba(38, 34, 26, 0.08);
 }
+
+/* High-contrast dark wordmark in the light beige footer */
+.solveig-footer .solveig-wordmark {
+  color: #17251f;
+}
+.solveig-footer .solveig-wordmark small {
+  color: #8c6d46;
+}

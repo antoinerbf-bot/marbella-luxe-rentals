@@ -90,6 +90,19 @@ export const AlmarisHome: React.FC<AlmarisHomeProps> = ({onSelectService,onOpenM
     const timer = window.setInterval(()=>setHeroSlide(current=>(current+1)%heroSlides.length),4000);
     return ()=>window.clearInterval(timer);
   },[heroPlaying,reduce,heroSlides.length]);
+  useEffect(()=>{
+    if (!lightbox) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setLightbox(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      document.body.style.overflow = prevOverflow;
+    };
+  },[lightbox]);
 
   return (
     <div className={`solveig-home ${scrolled?'is-scrolled':''} min-h-screen bg-[#f5f1e9] text-[#252d29] selection:bg-[#b38c5b]/30 selection:text-[#202b27]`}>
@@ -289,7 +302,7 @@ export const AlmarisHome: React.FC<AlmarisHomeProps> = ({onSelectService,onOpenM
         <div className="solveig-footer-bottom"><span>© {new Date().getFullYear()} SOLVEIG’S PRESTIGE SERVICES</span><span>SERVICE MULTILINGUE : FR · EN · ES · AR</span><span>MARBELLA · MIJAS · COSTA DEL SOL</span><span>CONFIDENTIALITÉ & DISCRÉTION</span></div>
       </footer>
       <a className="solveig-floating-whatsapp" href={waLink('Bonjour Solveig, je souhaite échanger avec vous.')} target="_blank" rel="noreferrer" aria-label="Contacter Solveig sur WhatsApp"><MessageCircle size={17}/><span>WhatsApp</span></a>
-      {lightbox && <div className="solveig-lightbox" role="dialog" aria-modal="true" aria-label={lightbox.alt} onClick={()=>setLightbox(null)}><button type="button" aria-label="Fermer l’image" onClick={()=>setLightbox(null)}><X size={22}/></button><img src={lightbox.src} alt={lightbox.alt}/><p>{lightbox.alt}</p></div>}
+      {lightbox && <div className="solveig-lightbox" role="dialog" aria-modal="true" aria-label={lightbox.alt} onClick={()=>setLightbox(null)}><button type="button" aria-label="Fermer l’image" onClick={()=>setLightbox(null)}><X size={22}/></button><img src={lightbox.src} alt={lightbox.alt} onClick={(event)=>event.stopPropagation()}/><p>{lightbox.alt}</p></div>}
     </div>
   );
 };

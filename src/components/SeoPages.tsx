@@ -246,7 +246,7 @@ function OrganizationSchema() {
       ]
     }
   };
-  return <script type="application/ld+json">{JSON.stringify(schema)}</script>;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
 
 export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
@@ -283,17 +283,17 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
   return (
     <div className="solveig-seo-page">
       <OrganizationSchema />
-      <script type="application/ld+json">{JSON.stringify({
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org', '@type': about ? 'AboutPage' : 'WebPage',
         name: page.title, description: page.description, inLanguage: 'fr',
         about: { '@type': page.kind === 'service' ? 'Service' : 'Organization', name: page.kind === 'service' ? `${page.serviceType} à ${page.locality}` : BRAND }
-      })}</script>
-      {page.kind === 'service' && <script type="application/ld+json">{JSON.stringify({
+      }) }} />
+      {page.kind === 'service' && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org', '@type': 'Service', name: `${page.serviceType} à ${page.locality}`,
         serviceType: page.serviceType, areaServed: { '@type': 'City', name: page.locality },
         provider: { '@type': 'Organization', name: BRAND, telephone: '+34 623 626 724' }
-      })}</script>}
-      {page.faqs.length > 0 && <script type="application/ld+json">{JSON.stringify({
+      }) }} />}
+      {page.faqs.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
         mainEntity: page.faqs.map((f) => ({
@@ -301,15 +301,15 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
           name: f.question,
           acceptedAnswer: { '@type': 'Answer', text: f.answer }
         }))
-      })}</script>}
-      <script type="application/ld+json">{JSON.stringify({
+      }) }} />}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://solveigconciergerie.com/' },
           { '@type': 'ListItem', position: 2, name: page.title, item: `https://solveigconciergerie.com${page.path}` }
         ]
-      })}</script>
+      }) }} />
       <header className="seo-header">
         <a className="seo-brand" href="/" aria-label="Solveig’s Prestige Services — accueil"><span>SOLVEIG’S</span><small>PRESTIGE SERVICES</small></a>
         <nav aria-label="Navigation secondaire"><a href="/a-propos">Notre histoire</a><a href="/zones-intervention-costa-del-sol">Zones desservies</a><a href="/#services">Services</a></nav>
