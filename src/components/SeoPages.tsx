@@ -25,37 +25,39 @@ export type SeoPage = {
 export const seoPages: SeoPage[] = [
   {
     path: '/a-propos', kind: 'about',
-    title: 'Conciergerie privée Marbella, Mijas & Chef à domicile | Solveig',
-    description: 'Conciergerie privée 7j/7, gestion de propriété et chef à domicile à Marbella, Mijas, Puerto Banús, Estepona et Benahavís. 30 ans d’hospitalité et Michelin.',
-    kicker: 'CONCIERGERIE PRIVÉE · GESTION DE PROPRIÉTÉ · CHEF À DOMICILE',
-    h1: 'Conciergerie privée à Marbella & Mijas, et chef à domicile sur la Costa del Sol.',
-    intro: 'Fondée par Solveig et Dominique Hybord, Solveig’s Prestige Services réunit plus de trente ans d’hospitalité et de gastronomie étoilée au service de vos villas, séjours et tables privées à Marbella, Mijas et dans toutes les communes alentour.',
-    image: '/about-villa-charm.jpg', imageAlt: 'Villa méditerranéenne d’exception gérée par Solveig’s Prestige Services entre Marbella et Mijas sur la Costa del Sol',
-    heading: 'Trente ans d’hospitalité et de gastronomie, de Paris et la Savoie à la Costa del Sol',
+    title: 'Conciergerie privée Mijas, Gestion de propriété & Chef à domicile | Solveig',
+    description: 'Conciergerie privée à Mijas (Mijas Pueblo, La Cala de Mijas, Mijas Costa, Calahonda, Riviera del Sol) & Marbella : gestion de propriété, location saisonnière et chef à domicile Dominique Hybord.',
+    kicker: 'CONCIERGERIE PRIVÉE À MIJAS · GESTION DE PROPRIÉTÉ · CHEF À DOMICILE',
+    h1: 'Conciergerie privée à Mijas, gestion de propriété & chef à domicile sur la Costa del Sol.',
+    intro: 'Fondée par Solveig et Dominique Hybord, Solveig’s Prestige Services réunit plus de trente ans d’hospitalité et de gastronomie étoilée au service de vos villas, séjours et tables privées à Mijas — de Mijas Pueblo à La Cala de Mijas, Calahonda et Riviera del Sol — ainsi qu’à Marbella et sur toute la Costa del Sol.',
+    image: '/about-villa-charm.jpg', imageAlt: 'Villa méditerranéenne gérée par Solveig’s Prestige Services à Mijas et Marbella sur la Costa del Sol',
+    heading: 'Trente ans d’hospitalité et de gastronomie, au service de votre villa à Mijas et sur la Costa del Sol',
     paragraphs: [
       'Derrière Solveig’s Prestige Services se trouvent deux parcours complémentaires dédiés à l’art de recevoir. Formé dans de grandes maisons françaises — notamment auprès de Michel Rostang (2 étoiles Michelin à Paris) et à l’Auberge du Père Bise à Talloires — le Chef Dominique Hybord a ensuite dirigé avec Solveig le restaurant La Fleur de Sel, distingué par un Bib Gourmand du Guide Michelin et deux toques au Gault & Millau.',
-      'Aujourd’hui installés entre Marbella et Mijas, Solveig et Dominique mettent cette exigence de maison gastronomique au service des propriétaires de résidences secondaires et des voyageurs francophones et internationaux sur toute la Costa del Sol. Qu’il s’agisse de veiller sur votre villa 365 jours par an, d’organiser une conciergerie privée 7j/7, de piloter vos locations saisonnières ou de recevoir vos proches autour d’un dîner de chef à domicile, chaque mission repose sur une interlocutrice unique, une discrétion absolue et une transparence totale.',
-      'Notre ancrage local couvre l’ensemble du littoral et de l’arrière-pays : Marbella (Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, San Pedro Alcántara), Mijas (Mijas Pueblo, Valtocado, La Cala de Mijas, Calahonda, Riviera del Sol), ainsi que Benahavís, Estepona, Ojén, Fuengirola, Benalmádena et Manilva. Service multilingue assuré en français, anglais, espagnol et arabe.'
+      'Aujourd’hui ancrés sur la Costa del Sol autour de Mijas et Marbella, Solveig et Dominique mettent cette exigence de maison gastronomique au service des propriétaires de résidences secondaires et des voyageurs francophones et internationaux. Qu’il s’agisse d’une conciergerie privée à Mijas 7j/7, d’une gestion de propriété à l’année (Property Management), d’une gestion locative saisonnière clé en main ou d’un dîner de chef à domicile dans votre villa, chaque mission repose sur une interlocutrice unique, une discrétion absolue et une transparence totale.',
+      'Notre présence quotidienne couvre en priorité l’ensemble de la commune de Mijas : Mijas Pueblo, Valtocado, la Sierra de Mijas, La Cala de Mijas, El Chaparral, Torrenueva, Sitio de Calahonda, Riviera del Sol et Miraflores — ainsi que Marbella (Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, San Pedro Alcántara) et les communes voisines (Fuengirola, Benahavís, Estepona, Ojén, Benalmádena, Manilva). Service multilingue assuré en français, anglais, espagnol et arabe.'
     ],
     highlights: [
       { title: '30+ ans d’exigence', text: 'Un savoir-faire forgé dans les maisons étoilées, le Guide Michelin (Bib Gourmand) et Gault & Millau (2 Toques).' },
-      { title: 'Présence locale 7j/7', text: 'Un relais direct sur place à Marbella, Mijas et environs, avec comptes-rendus photo et 0 € de surcoût caché sur les artisans.' },
-      { title: '4 métiers intégrés', text: 'Gestion de propriété, conciergerie lifestyle, gestion locative clé en main et chef à domicile dans votre villa.' }
+      { title: 'Ancrage local à Mijas 7j/7', text: 'Un relais francophone sur place à Mijas Pueblo, Mijas Costa et Marbella, avec comptes-rendus photo et 0 € de surcoût caché sur les artisans.' },
+      { title: '4 métiers intégrés', text: 'Gestion de propriété, conciergerie privée 7j/7, gestion locative saisonnière et chef à domicile dans votre villa.' }
     ],
     process: [
-      { title: 'Un premier échange direct', text: 'Vous présentez à Solveig votre propriété, votre secteur (Marbella, Mijas, Estepona, Benahavís…) ou le séjour que vous préparez.' },
-      { title: 'Un accompagnement sur-mesure', text: 'Nous définissons un cadre clair : fréquence des visites d’intendance, option locative, envies de conciergerie ou menu du Chef.' },
-      { title: 'Sérénité 365 jours par an', text: 'Votre villa est veillée, préparée avant chaque arrivée et vos réceptions privées sont orchestrées jusque dans le moindre détail.' }
+      { title: 'Un premier échange direct', text: 'Vous présentez à Solveig votre propriété à Mijas (Mijas Pueblo, La Cala, Calahonda, Riviera del Sol), à Marbella ou dans les environs, ainsi que vos besoins.' },
+      { title: 'Un accompagnement sur-mesure', text: 'Nous définissons un cadre clair : fréquence des visites d’intendance, formule de gestion locative, services de conciergerie ou menu du Chef à domicile.' },
+      { title: 'Sérénité 365 jours par an', text: 'Votre maison est veillée, préparée avant chaque arrivée et vos réceptions privées sont orchestrées jusque dans le moindre détail.' }
     ],
     faqs: [
-      { question: 'Quels services propose votre conciergerie privée à Marbella et Mijas ?', answer: 'Solveig’s Prestige Services propose quatre métiers complémentaires : la gestion de propriété à l’année (Property Management), la conciergerie privée et lifestyle 7j/7 (chauffeurs VIP, tables, beach clubs, yachts), la gestion locative saisonnière (Option 1 ou Option 2 clé en main) et le chef à domicile privé avec Dominique Hybord.' },
-      { question: 'Dans quelles villes autour de Marbella et Mijas intervenez-vous ?', answer: 'Nous intervenons quotidiennement à Marbella (Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, San Pedro Alcántara), Mijas Pueblo, La Cala de Mijas, Calahonda et Riviera del Sol, ainsi que dans les communes voisines : Benahavís, Estepona, Ojén, Fuengirola, Benalmádena et Manilva.' },
-      { question: 'Comment fonctionne la gestion de propriété (Property Management) à l’année ?', answer: 'Nous effectuons des visites régulières planifiées de votre villa ou appartement, vérifions la sécurité, l’entretien, la piscine et le jardin, coordonnons les artisans locaux sans aucun surcoût caché (0 € de marge cachée) et vous envoyons un compte-rendu photo après chaque passage.' },
-      { question: 'Peut-on réserver le Chef à domicile Dominique Hybord à Marbella, Mijas, Estepona ou Benahavís ?', answer: 'Oui. Le Chef Dominique Hybord (distingué Bib Gourmand Michelin et 2 Toques Gault & Millau) se déplace directement dans votre villa à Marbella, Mijas, Benahavís, Estepona, Fuengirola et sur la Costa del Sol pour un dîner gastronomique (6 à 15 convives), un déjeuner méditerranéen, un cocktail privé ou une prestation de chef résident.' },
-      { question: 'Quelles sont vos deux formules de location saisonnière sur la Costa del Sol ?', answer: 'L’Option 1 s’adresse aux propriétaires qui gèrent eux-mêmes leurs réservations : nous assurons l’intendance, l’accueil VIP, le linge et le ménage hôtelier. L’Option 2 est une gestion locative intégrale clé en main incluant la gestion complète des séjours et des voyageurs.' },
-      { question: 'Votre conciergerie est-elle francophone et multilingue ?', answer: 'Oui. Solveig et Dominique sont français, installés sur place en Andalousie, et assurent un accompagnement multilingue en français, anglais, espagnol et arabe (FR · EN · ES · AR) pour vous et vos invités internationaux.' },
-      { question: 'Intervenez-vous pour préparer la villa avant notre arrivée ?', answer: 'Oui. Notre protocole d’arrivée propriétaire comprend l’aération et la remise en route de la maison, le contrôle ménage et linge, la mise à température, les courses de bienvenue et les fleurs fraîches pour que vous profitiez de votre maison dès la première minute.' },
-      { question: 'Comment obtenir un devis ou vérifier une disponibilité ?', answer: 'Contactez directement Solveig par WhatsApp au +34 623 626 724, par téléphone ou par e-mail (solveighybord@gmail.com) en précisant votre commune, le service souhaité et vos dates. Chaque proposition est établie sur-mesure et en toute confidentialité.' }
+      { question: 'Quels services propose votre conciergerie privée à Mijas et Mijas Costa ?', answer: 'Solveig’s Prestige Services réunit quatre métiers pour les propriétaires et voyageurs à Mijas (Mijas Pueblo, La Cala de Mijas, Calahonda, Riviera del Sol) et Marbella : la gestion de propriété à l’année (Property Management), la conciergerie privée & lifestyle 7j/7 (chauffeurs depuis l’aéroport de Málaga, tables, golfs, sorties en mer), la gestion locative saisonnière (Option 1 intendance ou Option 2 clé en main) et le chef à domicile privé avec Dominique Hybord.' },
+      { question: 'Intervenez-vous dans tous les quartiers de Mijas (Pueblo, La Cala, Calahonda, Riviera del Sol) ?', answer: 'Oui. Mijas est notre territoire de cœur : nous intervenons au quotidien à Mijas Pueblo, Valtocado, Sierra de Mijas, La Cala de Mijas, El Chaparral, Torrenueva, Sitio de Calahonda, Riviera del Sol, Miraflores et Las Lagunas, ainsi qu’à Marbella, Fuengirola, Benahavís, Estepona, Ojén et Benalmádena.' },
+      { question: 'Comment fonctionne la gestion de propriété (Property Management) à Mijas à l’année ?', answer: 'Nous assurons des visites régulières planifiées de votre villa ou appartement à Mijas, le contrôle de sécurité, de l’humidité, de la piscine et du jardin, la garde des clés, la réception de livraisons et la coordination d’artisans locaux fiables sans aucun surcoût caché (0 € de marge sur les factures), avec un compte-rendu photo détaillé après chaque passage.' },
+      { question: 'Peut-on réserver un chef à domicile à Mijas (La Cala, Calahonda, Mijas Pueblo) et Marbella ?', answer: 'Oui. Le Chef Dominique Hybord (distingué Bib Gourmand du Guide Michelin et 2 Toques Gault & Millau) imagine le menu avec vous et cuisine directement dans votre villa à Mijas, Mijas Costa, Marbella, Benahavís ou Estepona : dîner gastronomique (6 à 15 convives avec service dédié), déjeuner méditerranéen, cocktail privé ou chef résident sur plusieurs jours.' },
+      { question: 'Comment confier la gestion locative saisonnière de sa villa ou de son appartement à Mijas ?', answer: 'Deux formules claires s’adaptent à votre rythme : l’Option 1 si vous gérez vous-même vos réservations (nous assurons la remise des clés, l’accueil personnalisé des voyageurs, le linge hôtelier, le ménage complet et l’état des lieux) ; l’Option 2 pour une gestion locative saisonnière intégrale clé en main.' },
+      { question: 'Combien coûte une conciergerie ou un chef à domicile à Mijas ?', answer: 'Chaque propriété et chaque réception étant uniques (surface, jardin, piscine, fréquence de passages, nombre de convives), nous établissons un devis personnalisé, clair et sans frais cachés dès notre premier échange avec Solveig.' },
+      { question: 'Votre conciergerie à Mijas est-elle francophone et multilingue ?', answer: 'Oui. Solveig et Dominique sont français, installés sur place en Andalousie, et échangent couramment en français, anglais, espagnol et arabe (FR · EN · ES · AR) pour accompagner les propriétaires francophones comme leurs locataires et invités internationaux.' },
+      { question: 'Pouvez-vous préparer notre villa à Mijas avant notre arrivée ?', answer: 'Oui. Notre protocole d’arrivée propriétaire comprend l’aération et la remise en route complète de la maison, la vérification du ménage et du linge, la mise à température, les courses de bienvenue, les fleurs fraîches et, si vous le souhaitez, un premier dîner préparé par le Chef.' },
+      { question: 'Que faire si un artisan doit intervenir pendant notre absence à Mijas ?', answer: 'En tant que relais local de confiance, Solveig sélectionne et coordonne des artisans locaux vérifiés (plomberie, climatisation, électricité, piscine, jardinage), ouvre la propriété, supervise le chantier et vous transmet les devis réels sans commission cachée ainsi que des photos de fin d’intervention.' },
+      { question: 'Comment contacter Solveig pour un devis ou une disponibilité à Mijas ?', answer: 'Écrivez directement à Solveig sur WhatsApp au +34 623 626 724, par téléphone ou par e-mail (solveighybord@gmail.com) en indiquant votre quartier (Mijas Pueblo, La Cala de Mijas, Calahonda, Riviera del Sol, Marbella…), le service recherché et vos dates.' }
     ]
   },
   {
@@ -223,6 +225,12 @@ function OrganizationSchema() {
     email: EMAIL,
     telephone: '+34 623 626 724',
     priceRange: '€€€',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Mijas',
+      addressRegion: 'Málaga',
+      addressCountry: 'ES'
+    },
     founders: [
       { '@type': 'Person', name: 'Solveig Hybord' },
       { '@type': 'Person', name: 'Dominique Hybord', jobTitle: 'Chef à domicile' }
@@ -230,19 +238,20 @@ function OrganizationSchema() {
     knowsLanguage: ['fr', 'en', 'es', 'ar'],
     award: ['Bib Gourmand Guide Michelin', '2 Toques Gault & Millau'],
     areaServed: [
-      'Marbella', 'Mijas', 'Mijas Pueblo', 'La Cala de Mijas', 'Calahonda',
-      'Riviera del Sol', 'Puerto Banús', 'Nueva Andalucía', 'Sierra Blanca',
-      'San Pedro Alcántara', 'Benahavís', 'Estepona', 'Ojén', 'Fuengirola',
+      'Mijas', 'Mijas Pueblo', 'Mijas Costa', 'La Cala de Mijas', 'Calahonda',
+      'Riviera del Sol', 'Valtocado', 'Miraflores', 'El Chaparral', 'Torrenueva',
+      'Marbella', 'Puerto Banús', 'Nueva Andalucía', 'Sierra Blanca',
+      'San Pedro Alcántara', 'Fuengirola', 'Benahavís', 'Estepona', 'Ojén',
       'Benalmádena', 'Manilva', 'Costa del Sol'
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Services de conciergerie privée, gestion de propriété et chef à domicile',
+      name: 'Services de conciergerie privée, gestion de propriété et chef à domicile à Mijas et Marbella',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion de propriété à Marbella et Mijas (Property Management)' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Conciergerie privée & lifestyle 7j/7 sur la Costa del Sol' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion locative et location saisonnière haut de gamme' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Chef à domicile privé Dominique Hybord à Marbella, Mijas et environs' } }
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Conciergerie privée à Mijas, Mijas Pueblo, La Cala de Mijas et Mijas Costa' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion de propriété à Mijas et Marbella (Property Management)' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion locative et location saisonnière haut de gamme à Mijas' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Chef à domicile privé Dominique Hybord à Mijas, Marbella et Costa del Sol' } }
       ]
     }
   };
@@ -324,7 +333,7 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
             <h1>{page.h1}</h1>
             <p className="seo-lead">{page.intro}</p>
             <div className="seo-actions"><a className="seo-button-primary" href={wa} target="_blank" rel="noreferrer">Parler de votre projet <ArrowRight size={17}/></a><a className="seo-button-text" href={PHONE_TEL}><Phone size={16}/> {PHONE_DISPLAY}</a></div>
-            <span className="seo-location"><MapPin size={15}/> MARBELLA · MIJAS · COSTA DEL SOL</span>
+            <span className="seo-location"><MapPin size={15}/> {about ? 'MIJAS · MARBELLA · COSTA DEL SOL' : 'MARBELLA · MIJAS · COSTA DEL SOL'}</span>
           </div>
           <div className="seo-hero-image"><img src={page.image} alt={page.imageAlt}/><span>{about ? 'L’ART DE RECEVOIR' : page.kicker}</span></div>
         </section>
@@ -338,74 +347,116 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
           {page.highlights.map((item, index) => <article key={item.title}><span>0{index + 1}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}
         </section>
 
-        {about && <section className="seo-recognition"><span>UN PARCOURS GASTRONOMIQUE & HÔTELIER DISTINGUÉ</span><strong>Bib Gourmand <i>·</i> Guide Michelin</strong><strong>Deux toques <i>·</i> Gault & Millau</strong><strong>Multilingue <i>·</i> FR · EN · ES · AR</strong><small>Plus de 30 ans d’hospitalité et de gastronomie d’auteur, aujourd’hui dédiés aux villas de Marbella, Mijas et la Costa del Sol.</small></section>}
+        {about && <section className="seo-recognition"><span>UN PARCOURS GASTRONOMIQUE & HÔTELIER DISTINGUÉ</span><strong>Bib Gourmand <i>·</i> Guide Michelin</strong><strong>Deux toques <i>·</i> Gault & Millau</strong><strong>Multilingue <i>·</i> FR · EN · ES · AR</strong><small>Plus de 30 ans d’hospitalité et de gastronomie d’auteur, aujourd’hui dédiés aux villas de Mijas, Mijas Costa, Marbella et la Costa del Sol.</small></section>}
 
         {about && (
-          <section className="seo-about-pillars" aria-label="Nos 4 pôles d’expertise à Marbella et Mijas">
+          <section className="seo-about-pillars" aria-label="Nos 4 pôles d’expertise à Mijas et Marbella">
             <div className="seo-pillars-head">
-              <p className="seo-kicker">QUATRE MÉTIERS D’EXCELLENCE SUR LA COSTA DEL SOL</p>
-              <h2>Une conciergerie complète,<br/><em>de votre villa à votre table.</em></h2>
+              <p className="seo-kicker">QUATRE MÉTIERS D’EXCELLENCE À MIJAS & SUR LA COSTA DEL SOL</p>
+              <h2>Une conciergerie complète à Mijas,<br/><em>de votre villa à votre table.</em></h2>
             </div>
             <div className="seo-pillars-grid">
               <article>
-                <span>01 · PROPERTY MANAGEMENT</span>
-                <h3>Gestion de propriété à l’année</h3>
-                <p>Surveillance régulière 365j/an, vérifications techniques, coordination des artisans sans aucun surcoût caché, hivernage et préparation VIP avant votre arrivée à Marbella, Mijas, Benahavís ou Estepona.</p>
-                <a href="/#services">Voir la gestion de propriété <ArrowUpRight size={14}/></a>
+                <div className="seo-pillar-media"><img src="/property-management-charm.jpg" alt="Gestion de propriété et intendance de villa à Mijas et sur la Costa del Sol" loading="lazy"/></div>
+                <div className="seo-pillar-body">
+                  <span>01 · PROPERTY MANAGEMENT MIJAS</span>
+                  <h3>Gestion de propriété à Mijas à l’année</h3>
+                  <p>Surveillance régulière 365j/an, garde des clés, vérifications techniques (piscine, jardin, humidité, sécurité), coordination d’artisans locaux sans surcoût caché, hivernage et préparation VIP avant chaque séjour à Mijas Pueblo, La Cala de Mijas, Calahonda, Riviera del Sol et Marbella.</p>
+                  <a href="/#services">Voir la gestion de propriété <ArrowUpRight size={14}/></a>
+                </div>
               </article>
               <article>
-                <span>02 · LIFESTYLE 7J/7</span>
-                <h3>Conciergerie privée à Marbella & Mijas</h3>
-                <p>Transferts privés depuis l’aéroport de Malaga, réservations de tables étoilées et beach clubs, yacht charter au départ de Puerto Banús, bien-être en villa et personnel de maison de confiance.</p>
-                <a href="/conciergerie-marbella">Conciergerie Marbella <ArrowUpRight size={14}/></a>
+                <div className="seo-pillar-media"><img src="/concierge-yacht-vip.jpg" alt="Conciergerie privée 7j/7 et expériences lifestyle entre Mijas et Marbella" loading="lazy"/></div>
+                <div className="seo-pillar-body">
+                  <span>02 · CONCIERGERIE PRIVÉE 7J/7</span>
+                  <h3>Conciergerie privée à Mijas & Marbella</h3>
+                  <p>Transferts privés depuis l’aéroport de Málaga, réservations de restaurants, golfs (La Cala Resort, Miraflores, El Chaparral) et beach clubs, sorties en mer, bien-être en villa et personnel de maison de confiance à Mijas Costa et Marbella.</p>
+                  <a href="/conciergerie-mijas">Conciergerie à Mijas <ArrowUpRight size={14}/></a>
+                </div>
               </article>
               <article>
-                <span>03 · LOCATION SAISONNIÈRE</span>
-                <h3>Gestion locative sur-mesure</h3>
-                <p>Deux formules claires : Option 1 (intendance, accueil VIP et ménage hôtelier pour vos propres réservations) ou Option 2 (gestion locative intégrale clé en main pour valoriser votre bien).</p>
-                <a href="/conciergerie-mijas">Conciergerie Mijas <ArrowUpRight size={14}/></a>
+                <div className="seo-pillar-media"><img src="/rental-management-charm.jpg" alt="Gestion locative saisonnière de villa et appartement à Mijas Costa" loading="lazy"/></div>
+                <div className="seo-pillar-body">
+                  <span>03 · LOCATION SAISONNIÈRE MIJAS</span>
+                  <h3>Gestion locative à Mijas sur-mesure</h3>
+                  <p>Deux formules transparentes pour votre résidence secondaire à Mijas : Option 1 (intendance, remise des clés, accueil VIP, linge hôtelier et ménage pour vos propres réservations) ou Option 2 (gestion locative saisonnière intégrale clé en main).</p>
+                  <a href="/conciergerie-mijas">Découvrir les formules <ArrowUpRight size={14}/></a>
+                </div>
               </article>
               <article>
-                <span>04 · TABLE PRIVÉE EN VILLA</span>
-                <h3>Chef à domicile Dominique Hybord</h3>
-                <p>Dîners gastronomiques (6 à 15 convives), déjeuners méditerranéens, cocktails privés ou chef résident sur plusieurs jours, cuisinés sur place dans votre villa avec service dédié.</p>
-                <a href="/chef-a-domicile-marbella">Chef à domicile Marbella <ArrowUpRight size={14}/></a>
+                <div className="seo-pillar-media"><img src="/chef-dominique-cepes.jpg" alt="Le Chef à domicile Dominique Hybord pour dîners privés en villa à Mijas et Marbella" className="seo-pillar-img-top" loading="lazy"/></div>
+                <div className="seo-pillar-body">
+                  <span>04 · CHEF À DOMICILE MIJAS</span>
+                  <h3>Chef à domicile à Mijas — Dominique Hybord</h3>
+                  <p>Dîners gastronomiques en villa (6 à 15 convives avec service dédié), déjeuners méditerranéens, cocktails privés ou chef résident sur plusieurs jours, imaginés avec vous et cuisinés sur place à Mijas, La Cala de Mijas, Calahonda et Marbella.</p>
+                  <a href="/chef-a-domicile-mijas">Chef à domicile à Mijas <ArrowUpRight size={14}/></a>
+                </div>
               </article>
             </div>
           </section>
         )}
 
         {about && (
-          <section className="seo-about-territory" aria-label="Villes et quartiers desservis autour de Marbella et Mijas">
+          <section className="seo-about-chef" aria-label="Le Chef à domicile Dominique Hybord à Mijas">
+            <div className="seo-chef-copy">
+              <p className="seo-kicker">CHEF PRIVÉ EN VILLA · MIJAS & COSTA DEL SOL</p>
+              <h2>La gastronomie étoilée,<br/><em>cuisinée dans votre villa à Mijas.</em></h2>
+              <p>Ancien des cuisines de Michel Rostang (2★ Michelin à Paris) et de l’Auberge du Père Bise à Talloires, distingué par un Bib Gourmand Michelin et deux toques au Gault & Millau à La Fleur de Sel, Dominique Hybord transforme votre terrasse de Mijas Pueblo, La Cala de Mijas, Calahonda ou Marbella en table privée d’exception.</p>
+              <ul>
+                <li>Menu construit sur-mesure avec le Chef selon vos envies et la saison</li>
+                <li>Courses au marché, cuisine sur place, dressage à l’assiette et remise en ordre complète</li>
+                <li>Dîner gastronomique (6 à 15 convives avec service dédié), déjeuner ensoleillé, cocktail ou chef résident</li>
+              </ul>
+              <div className="seo-chef-links">
+                <a className="seo-button-dark" href="/chef-a-domicile-mijas">Chef à domicile à Mijas <ArrowUpRight size={15}/></a>
+                <a className="seo-link-inline" href="/chef-a-domicile-marbella">Chef à domicile à Marbella <ArrowUpRight size={14}/></a>
+              </div>
+            </div>
+            <div className="seo-chef-gallery">
+              <figure className="seo-chef-photo-main"><img src="/hero-private-table.jpg" alt="Table privée dressée en terrasse face à la Méditerranée par le Chef Dominique Hybord à Mijas" loading="lazy"/><figcaption>Table privée face à la Méditerranée</figcaption></figure>
+              <figure><img src="/chef-villa-gastro.jpg" alt="Cuisine gastronomique de saison préparée en villa à Mijas Costa" loading="lazy"/></figure>
+              <figure><img src="/mijas-pueblo-charme.jpg" alt="Mijas Pueblo, village blanc au cœur de notre zone d’intervention" loading="lazy"/></figure>
+            </div>
+          </section>
+        )}
+
+        {about && (
+          <section className="seo-about-territory" aria-label="Villes et quartiers desservis à Mijas et Marbella">
             <div className="seo-pillars-head">
-              <p className="seo-kicker">ANCRAGE LOCAL · MARBELLA, MIJAS & ENVIRONS</p>
-              <h2>Votre conciergerie et votre chef,<br/><em>partout autour de Marbella et Mijas.</em></h2>
-              <p className="seo-territory-intro">Une connaissance fine de chaque quartier résidentiel nous permet d’intervenir rapidement pour l’intendance de votre maison, vos séjours privés ou un dîner gastronomique à domicile.</p>
+              <p className="seo-kicker">ANCRAGE LOCAL · MIJAS PUEBLO, MIJAS COSTA & MARBELLA</p>
+              <h2>Votre conciergerie et votre chef,<br/><em>au cœur de Mijas et de la Costa del Sol.</em></h2>
+              <p className="seo-territory-intro">Installés au quotidien entre Mijas et Marbella, nous connaissons chaque urbanisation, résidence et accès pour assurer l’intendance de votre propriété, vos séjours privés et vos réceptions gastronomiques à domicile.</p>
             </div>
             <div className="seo-territory-columns">
+              <div className="seo-territory-primary">
+                <span className="seo-territory-badge">CŒUR D’INTERVENTION</span>
+                <h3>Mijas Pueblo & Mijas Costa</h3>
+                <p>Mijas Pueblo, Valtocado, Sierra de Mijas, La Cala de Mijas, El Chaparral, Torrenueva, Sitio de Calahonda, Riviera del Sol, Miraflores et Las Lagunas.</p>
+                <div className="seo-territory-links">
+                  <a href="/conciergerie-mijas">Conciergerie privée à Mijas <ArrowUpRight size={13}/></a>
+                  <a href="/chef-a-domicile-mijas">Chef à domicile à Mijas <ArrowUpRight size={13}/></a>
+                </div>
+              </div>
               <div>
                 <h3>Marbella & ses quartiers</h3>
-                <p>Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, San Pedro Alcántara, Casco Antiguo et Nueva Andalucía Golf Valley.</p>
+                <p>Golden Mile, Puerto Banús, Nueva Andalucía, Sierra Blanca, San Pedro Alcántara, Casco Antiguo et la Vallée du Golf.</p>
                 <div className="seo-territory-links">
                   <a href="/conciergerie-marbella">Conciergerie à Marbella <ArrowUpRight size={13}/></a>
                   <a href="/chef-a-domicile-marbella">Chef à domicile à Marbella <ArrowUpRight size={13}/></a>
                 </div>
               </div>
               <div>
-                <h3>Mijas Pueblo & Mijas Costa</h3>
-                <p>Mijas Pueblo, Valtocado, Sierra de Mijas, La Cala de Mijas, El Chaparral, Torrenueva, Calahonda, Riviera del Sol et Miraflores.</p>
-                <div className="seo-territory-links">
-                  <a href="/conciergerie-mijas">Conciergerie à Mijas <ArrowUpRight size={13}/></a>
-                  <a href="/chef-a-domicile-mijas">Chef à domicile à Mijas <ArrowUpRight size={13}/></a>
-                </div>
-              </div>
-              <div>
                 <h3>Villes voisines de la Costa del Sol</h3>
-                <p>Benahavís (La Zagaleta, Los Arqueros), Estepona, Ojén, Fuengirola, Benalmádena et Manilva — interventions confirmées selon votre adresse.</p>
+                <p>Fuengirola, Benahavís (La Zagaleta, Los Arqueros), Estepona, Ojén, Benalmádena et Manilva — interventions confirmées selon votre adresse.</p>
                 <div className="seo-territory-links">
                   <a href="/zones-intervention-costa-del-sol">Toutes nos zones d’intervention <ArrowUpRight size={13}/></a>
                 </div>
               </div>
+            </div>
+            <div className="seo-sector-strip" aria-label="Secteurs couverts à Mijas et environs">
+              {['Mijas Pueblo','La Cala de Mijas','Mijas Costa','Calahonda','Riviera del Sol','Valtocado','Miraflores','El Chaparral','Torrenueva','Marbella','Puerto Banús','Nueva Andalucía','Fuengirola','Benahavís','Estepona'].map((sector) => (
+                <span key={sector}><MapPin size={12}/> {sector}</span>
+              ))}
             </div>
           </section>
         )}
@@ -423,7 +474,8 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
           {!about && page.kind !== 'area' && <a href="/a-propos"><span>01 / NOTRE HISTOIRE</span><h3>Une hospitalité façonnée par l’expérience</h3><ArrowUpRight/></a>}
           {page.kind !== 'area' && <a href="/zones-intervention-costa-del-sol"><span>02 / LE TERRITOIRE</span><h3>Marbella, Mijas et les environs</h3><ArrowUpRight/></a>}
           {page.kind === 'service' && <a href={page.serviceType === 'Chef à domicile' ? (page.locality === 'Mijas' ? '/chef-a-domicile-marbella' : '/chef-a-domicile-mijas') : (page.locality === 'Mijas' ? '/conciergerie-marbella' : '/conciergerie-mijas')}><span>03 / AUTRE DESTINATION</span><h3>{page.serviceType} à {page.locality === 'Mijas' ? 'Marbella' : 'Mijas'}</h3><ArrowUpRight/></a>}
-          {about && <a href="/conciergerie-marbella"><span>02 / CONCIERGERIE</span><h3>Un relais à Marbella et Mijas</h3><ArrowUpRight/></a>}
+          {about && <a href="/conciergerie-mijas"><span>01 / CONCIERGERIE MIJAS</span><h3>Conciergerie privée à Mijas</h3><ArrowUpRight/></a>}
+          {about && <a href="/chef-a-domicile-mijas"><span>03 / CHEF PRIVÉ MIJAS</span><h3>Chef à domicile à Mijas</h3><ArrowUpRight/></a>}
           {page.kind === 'area' && <><a href="/conciergerie-marbella"><span>01 / CONCIERGERIE</span><h3>Conciergerie privée à Marbella</h3><ArrowUpRight/></a><a href="/chef-a-domicile-mijas"><span>02 / CHEF PRIVÉ</span><h3>Chef à domicile à Mijas</h3><ArrowUpRight/></a></>}
         </div></section>
 

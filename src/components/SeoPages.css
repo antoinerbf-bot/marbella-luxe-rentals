@@ -43,28 +43,53 @@
   background: #fbf8f2;
   border: 1px solid #dcd3c4;
   border-radius: 14px;
-  padding: 28px 26px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
 }
-.seo-pillars-grid article > span {
+.seo-pillar-media {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+  background: #2b3530;
+}
+.seo-pillar-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+.seo-pillars-grid article:hover .seo-pillar-media img {
+  transform: scale(1.03);
+}
+.seo-pillar-img-top {
+  object-position: center 20%;
+}
+.seo-pillar-body {
+  padding: 26px 26px 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.seo-pillar-body > span {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: .18em;
   color: #9b744c;
 }
-.seo-pillars-grid article h3 {
+.seo-pillar-body h3 {
   font: 500 28px/1.1 'Cormorant Garamond', Georgia, serif;
   margin: 12px 0 10px;
   color: var(--sp-ink);
 }
-.seo-pillars-grid article p {
+.seo-pillar-body p {
   font-size: 12.5px;
   line-height: 1.85;
   color: #63665e;
   margin: 0 0 18px;
 }
-.seo-pillars-grid article a {
+.seo-pillar-body a {
   margin-top: auto;
   display: inline-flex;
   align-items: center;
@@ -75,7 +100,169 @@
   text-transform: uppercase;
   color: #1d3c3b;
 }
-.seo-pillars-grid article a:hover {
+.seo-pillar-body a:hover {
+  color: #a8795a;
+}
+
+.seo-about-chef {
+  padding: 96px 12%;
+  background: var(--sp-dark);
+  color: #f5eee3;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 60px;
+  align-items: center;
+}
+.seo-about-chef .seo-kicker {
+  color: #d6bf93;
+}
+.seo-about-chef h2 {
+  font: 400 clamp(38px, 4.5vw, 60px)/1 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -.02em;
+  margin: 0 0 22px;
+  color: #fff;
+}
+.seo-about-chef h2 em {
+  color: #d6bf93;
+  font-style: italic;
+}
+.seo-chef-copy > p:not(.seo-kicker) {
+  font-size: 13px;
+  line-height: 1.95;
+  color: #dcd6ca;
+  margin: 0 0 22px;
+}
+.seo-chef-copy ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.seo-chef-copy li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #ede6d9;
+}
+.seo-chef-copy li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 9px;
+  height: 1px;
+  background: #c7ad7d;
+}
+.seo-chef-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.seo-button-dark {
+  min-height: 46px;
+  padding: 0 22px;
+  background: #e8dcc8;
+  color: #223029 !important;
+  border-radius: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  transition: transform .2s, background .2s;
+}
+.seo-button-dark:hover {
+  background: #fff;
+  transform: translateY(-2px);
+}
+.seo-link-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: #d6bf93;
+}
+.seo-link-inline:hover {
+  color: #fff;
+}
+.seo-chef-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.seo-chef-gallery figure {
+  margin: 0;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #2b3831;
+  aspect-ratio: 4 / 3;
+}
+.seo-chef-photo-main {
+  grid-column: 1 / -1;
+  aspect-ratio: 16 / 10 !important;
+}
+.seo-chef-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.seo-chef-photo-main figcaption {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  padding: 6px 12px;
+  background: rgba(23, 36, 31, .76);
+  color: #f5ebda;
+  border-radius: 20px;
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.seo-territory-primary {
+  border-color: #b58c60 !important;
+  box-shadow: 0 10px 30px rgba(29, 43, 37, .07);
+}
+.seo-territory-badge {
+  align-self: flex-start;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #1d2b25;
+  color: #e8dcc8;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.seo-sector-strip {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.seo-sector-strip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 24px;
+  background: #f7f3eb;
+  border: 1px solid #d5cab6;
+  font-size: 10.5px;
+  color: #4b5249;
+}
+.seo-sector-strip svg {
   color: #a8795a;
 }
 .seo-territory-columns {
@@ -123,8 +310,13 @@
 }
 @media (max-width: 850px) {
   .seo-about-pillars,
-  .seo-about-territory {
+  .seo-about-territory,
+  .seo-about-chef {
     padding: 68px 8%;
+  }
+  .seo-about-chef {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
   .seo-pillars-grid,
   .seo-territory-columns {
