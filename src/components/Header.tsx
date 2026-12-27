@@ -87,8 +87,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu, onOpenMoroccoU
           </a>
 
           {/* Univers Marocain Button with Camel icon 🐪 and no 'MA' */}
-          <button
-            onClick={onOpenMoroccoUniverse}
+          <a
+            href="/maroc"
+            onClick={event => { if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onOpenMoroccoUniverse(); } }}
             className="group relative overflow-hidden inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-[#e5a872]/70 bg-gradient-to-r from-[#873e1c]/85 via-[#a34f24]/80 to-[#732f12]/85 backdrop-blur-md px-2.5 py-1.5 sm:px-4 sm:py-2 text-[10px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#fff7e8] shadow-[0_4px_18px_rgba(163,79,36,0.35)] transition-all duration-300 hover:border-[#ffd6aa] hover:scale-[1.02]"
           >
             <span className="text-sm sm:text-base">🐪</span>
@@ -96,7 +97,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu, onOpenMoroccoU
             <span className="min-[480px]:hidden">Maroc</span>
             <ArrowRight className="w-3 h-3 text-[#f9d7b4] hidden min-[360px]:inline transition-transform duration-300 group-hover:translate-x-0.5" />
             <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/20 to-transparent pointer-events-none" />
-          </button>
+          </a>
 
           {/* Only French content is currently published; do not advertise inactive translations. */}
           <span
