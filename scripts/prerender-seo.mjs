@@ -31,6 +31,82 @@ try {
     await writeFile(path.join(routeDir, 'index.html'), html, 'utf8');
   }
   console.log(`Pre-rendered ${seoPages.length} SEO pages into dist/.`);
+
+  // Homepage: inject the real homepage markup + SEO head tags so crawlers get full content
+  // without waiting for JavaScript. On the client, main.tsx replaces this markup with a fresh
+  // render (data-prerender="replace"), so the visual result is strictly identical to before.
+  const { AlmarisHome } = await server.ssrLoadModule('/src/components/AlmarisHome.tsx');
+  const noop = () => {};
+  const homeMarkup = renderToString(React.createElement(AlmarisHome, { onSelectService: noop, onOpenMorocco: noop }));
+  const homeTitle = template.match(/<title>([\s\S]*?)<\/title>/)[1];
+  const homeDescription = template.match(/<meta name="description" content="([^"]*)"/)[1];
+  const homeUrl = 'https://solveigconciergerie.com/';
+  const homeImage = 'https://solveigconciergerie.com/hero-marbella-coast.jpg';
+  const homeSchema = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${homeUrl}#website`,
+      url: homeUrl,
+      name: 'Solveig’s Prestige Services',
+      inLanguage: 'fr',
+      publisher: { '@id': 'https://solveigconciergerie.com/#organization' },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'LocalBusiness',
+      '@id': 'https://solveigconciergerie.com/#organization',
+      name: 'Solveig’s Prestige Services',
+      url: homeUrl,
+      image: homeImage,
+      logo: 'https://solveigconciergerie.com/favicon.svg',
+      description: homeDescription,
+      email: 'solveighybord@gmail.com',
+      telephone: '+34 623 626 724',
+      priceRange: '€€€',
+      address: { '@type': 'PostalAddress', addressLocality: 'Marbella', addressRegion: 'Málaga', addressCountry: 'ES' },
+      founders: [
+        { '@type': 'Person', name: 'Solveig Hybord' },
+        { '@type': 'Person', name: 'Dominique Hybord', jobTitle: 'Chef à domicile' },
+      ],
+      knowsLanguage: ['fr', 'en', 'es', 'ar'],
+      areaServed: ['Marbella', 'Mijas', 'Mijas Pueblo', 'La Cala de Mijas', 'Calahonda', 'Riviera del Sol', 'Puerto Banús', 'Nueva Andalucía', 'Costa del Sol'],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Conciergerie privée, gestion de propriété et chef à domicile',
+        itemListElement: [
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion de propriété à Marbella et Mijas', url: 'https://solveigconciergerie.com/conciergerie-marbella' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Conciergerie privée & lifestyle 7j/7 sur la Costa del Sol', url: 'https://solveigconciergerie.com/conciergerie-mijas' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Gestion locative et location saisonnière haut de gamme' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Chef à domicile à Marbella et Mijas', url: 'https://solveigconciergerie.com/chef-a-domicile-marbella' } },
+        ],
+      },
+    },
+  ];
+  const homeHead = [
+    `<meta name="description" content="${homeDescription}" />`,
+    `<meta name="robots" content="index, follow, max-image-preview:large" />`,
+    `<link rel="canonical" href="${homeUrl}" />`,
+    `<link rel="alternate" hreflang="fr" href="${homeUrl}" />`,
+    `<link rel="alternate" hreflang="x-default" href="${homeUrl}" />`,
+    `<meta property="og:locale" content="fr_FR" />`,
+    `<meta property="og:site_name" content="Solveig’s Prestige Services" />`,
+    `<meta property="og:url" content="${homeUrl}" />`,
+    `<meta property="og:title" content="${homeTitle.replace(/"/g, '&quot;')}" />`,
+    `<meta property="og:description" content="${homeDescription}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:image" content="${homeImage}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${homeTitle.replace(/"/g, '&quot;')}" />`,
+    `<meta name="twitter:description" content="${homeDescription}" />`,
+    `<meta name="twitter:image" content="${homeImage}" />`,
+    `<script type="application/ld+json">${JSON.stringify(homeSchema).replace(/</g, '\\u003c')}</script>`,
+  ].join('\n    ');
+  const homeHtml = template
+    .replace(/<meta name="description"[^>]*>/, homeHead)
+    .replace('<div id="root"></div>', `<div id="root" data-prerender="replace">${homeMarkup}</div>`);
+  await writeFile(path.join(rootDir, 'dist/index.html'), homeHtml, 'utf8');
+  console.log('Pre-rendered homepage into dist/index.html.');
 } finally {
   await server.close();
 }

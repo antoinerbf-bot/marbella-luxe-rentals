@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /crm
 
-Sitemap: https://solveigconciergeriemarbella.vercel.app/sitemap.xml
+Sitemap: https://solveigconciergerie.com/sitemap.xml
