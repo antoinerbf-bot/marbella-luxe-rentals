@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { resolveRoute, routePath, routeForService, pageMeta, type Route } from './routes';
 import { Header } from './components/Header';
 import { HeroCinematic } from './components/HeroCinematic';
 import { SectionsShowcase } from './components/SectionsShowcase';
@@ -6,39 +7,51 @@ import { AboutSection } from './components/AboutSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { MobileDrawer } from './components/MobileDrawer';
-import { ServiceDetailModal } from './components/ServiceDetailModal';
 import { MoroccoUniversePage } from './components/MoroccoUniversePage';
 import { ServicePage } from './components/ServicePage';
 import { MarbellaMijasSection } from './components/MarbellaMijasSection';
 
 export function App() {
-  const [currentUniverse, setCurrentUniverse] = useState<'marbella' | 'maroc'>('marbella');
+  const [route, setRoute] = useState<Route>(() => resolveRoute(window.location.pathname));
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [activeServiceId, setActiveServiceId] = useState<string | null>(null);
 
-  // If user is exploring a dedicated Service Page (full page view)
-  if (activeServiceId) {
-    return (
-      <ServicePage
-        serviceId={activeServiceId}
-        onBack={() => {
-          setActiveServiceId(null);
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-    );
+  const navigate = (next:Route) => {
+    const pathname = routePath(next);
+    if(window.location.pathname !== pathname || window.location.hash) {
+      window.history.pushState(null,'',pathname);
+    }
+    setRoute(next);
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  useEffect(() => {
+    const onPopState = () => {
+      setRoute(resolveRoute(window.location.pathname));
+      setMobileMenuOpen(false);
+    };
+    window.addEventListener('popstate',onPopState);
+    return () => window.removeEventListener('popstate',onPopState);
+  }, []);
+
+  useEffect(() => {
+    const meta = pageMeta(route);
+    document.title = meta.title + ' | Solveig’s Prestige Services';
+    document.querySelector('meta[name="description"]')?.setAttribute('content',meta.description);
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if(!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = new URL(meta.path,window.location.origin).href;
+  },[route]);
+
+  if (route.kind === 'service') {
+    return <ServicePage serviceId={route.id} onBack={() => navigate({kind:'home'})} />;
   }
-
-  // If user is exploring the dedicated Moroccan Universe
-  if (currentUniverse === 'maroc') {
-    return (
-      <MoroccoUniversePage
-        onBackToCostaDelSol={() => {
-          setCurrentUniverse('marbella');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
-      />
-    );
+  if (route.kind === 'morocco') {
+    return <MoroccoUniversePage onBackToCostaDelSol={() => navigate({kind:'home'})} />;
   }
 
   // Costa del Sol Universe (Marbella & Mijas)
@@ -47,15 +60,12 @@ export function App() {
       {/* Top Header */}
       <Header
         onOpenMobileMenu={() => setMobileMenuOpen(true)}
-        onOpenMoroccoUniverse={() => {
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
+        onOpenMoroccoUniverse={() => navigate({kind:'morocco'})}
       />
 
       {/* Hero Cinematic Section */}
       <HeroCinematic
-        onSelectService={(serviceId) => setActiveServiceId(serviceId)}
+        onSelectService={(serviceId) => navigate(routeForService(serviceId))}
       />
 
       {/* Dedicated Marbella, Mijas & Costa del Sol Section */}
@@ -63,7 +73,7 @@ export function App() {
 
       {/* Showcase and Content Sections (Services, Chef, Contact) */}
       <SectionsShowcase
-        onSelectService={(serviceId) => setActiveServiceId(serviceId)}
+        onSelectService={(serviceId) => navigate(routeForService(serviceId))}
       />
 
       {/* About Us & Dominique Hybord Legacy Section */}
@@ -71,10 +81,7 @@ export function App() {
 
       {/* Footer */}
       <Footer
-        onOpenMorocco={() => {
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
+        onOpenMorocco={() => navigate({kind:'morocco'})}
       />
 
       {/* Floating WhatsApp Action Button */}
@@ -84,18 +91,9 @@ export function App() {
       <MobileDrawer
         isOpen={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
-        onOpenMorocco={() => {
-          setMobileMenuOpen(false);
-          setCurrentUniverse('maroc');
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        }}
+        onOpenMorocco={() => navigate({kind:'morocco'})}
       />
 
-      {/* Interactive Service Detail Modal */}
-      <ServiceDetailModal
-        serviceId={activeServiceId}
-        onClose={() => setActiveServiceId(null)}
-      />
     </div>
   );
 }
