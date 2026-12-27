@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { services } from '../routes';
 import { ArrowRight, Check, KeyRound, Sparkles, ChefHat, MessageCircle, Phone, Mail, ZoomIn, X, CalendarDays, Newspaper } from 'lucide-react';
 
 interface SectionsShowcaseProps {
@@ -59,8 +60,9 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
         {/* 4 Cards Grid - PALACE VISUALS */}
         <div className="mt-8 sm:mt-14 grid gap-4 sm:gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {/* Card 1: Gestion de propriété */}
-          <div
-            onClick={() => onSelectService('property-management')}
+          <a
+            href={services['property-management'].path}
+            onClick={event => { if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onSelectService('property-management'); } }}
             className="group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl bg-[#fffdf8] border border-[#78664c]/15 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500"
           >
             <div className="relative h-44 sm:h-60 overflow-hidden">
@@ -90,11 +92,12 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </div>
-          </div>
+          </a>
 
           {/* Card 2: Conciergerie privée */}
-          <div
-            onClick={() => onSelectService('concierge-services')}
+          <a
+            href={services['concierge-services'].path}
+            onClick={event => { if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onSelectService('concierge-services'); } }}
             className="group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl bg-[#fffdf8] border border-[#78664c]/15 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500"
           >
             <div className="relative h-44 sm:h-60 overflow-hidden">
@@ -124,11 +127,12 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </div>
-          </div>
+          </a>
 
           {/* Card 3: Location saisonnière */}
-          <div
-            onClick={() => onSelectService('rental-management')}
+          <a
+            href={services['rental-management'].path}
+            onClick={event => { if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onSelectService('rental-management'); } }}
             className="group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl bg-[#fffdf8] border border-[#78664c]/15 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500"
           >
             <div className="relative h-44 sm:h-60 overflow-hidden">
@@ -171,11 +175,12 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </div>
-          </div>
+          </a>
 
           {/* Card 4: Chef à domicile */}
-          <div
-            onClick={() => onSelectService('chef-a-domicile')}
+          <a
+            href={services['chef-a-domicile'].path}
+            onClick={event => { if(event.button===0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onSelectService('chef-a-domicile'); } }}
             className="group cursor-pointer overflow-hidden rounded-2xl sm:rounded-3xl bg-[#fffdf8] border border-[#78664c]/15 shadow-sm hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-500"
           >
             <div className="relative h-44 sm:h-60 overflow-hidden">
@@ -205,7 +210,7 @@ export const SectionsShowcase: React.FC<SectionsShowcaseProps> = ({ onSelectServ
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
               </div>
             </div>
-          </div>
+          </a>
         </div>
       </section>
 
