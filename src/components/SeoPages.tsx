@@ -461,6 +461,47 @@ export const SeoLandingPage: React.FC<{ page: SeoPage }> = ({ page }) => {
           </section>
         )}
 
+        {about && (
+          <section className="seo-about-usecases" aria-label="Besoins fréquents des propriétaires et voyageurs à Mijas">
+            <div className="seo-pillars-head">
+              <p className="seo-kicker">PROPRIÉTAIRES &amp; SÉJOURS · MIJAS &amp; COSTA DEL SOL</p>
+              <h2>Des réponses concrètes à chaque besoin<br/><em>autour de votre villa à Mijas.</em></h2>
+            </div>
+            <div className="seo-usecases-grid">
+              <article>
+                <span>GARDE DE CLÉS · KEYHOLDING MIJAS</span>
+                <h3>Garde de clés &amp; intendance de villa à Mijas</h3>
+                <p>Vous résidez en France, en Belgique ou en Suisse ? Nous assurons la garde sécurisée des clés, les visites d’inspection à Mijas Pueblo, La Cala de Mijas, Calahonda et Riviera del Sol, le contrôle piscine/jardin et un compte-rendu photo après chaque passage.</p>
+              </article>
+              <article>
+                <span>GESTION AIRBNB · LOCATION SAISONNIÈRE</span>
+                <h3>Gestion locative &amp; Airbnb à Mijas Costa</h3>
+                <p>Remise des clés, accueil chaleureux de vos locataires, ménage hôtelier, blanchisserie, état des lieux d’entrée et de sortie, ou gestion locative saisonnière intégrale clé en main pour valoriser votre appartement ou villa à Mijas.</p>
+              </article>
+              <article>
+                <span>PRÉPARATION RÉSIDENCE SECONDAIRE</span>
+                <h3>Votre maison prête dès votre arrivée</h3>
+                <p>Ouverture et aération de la villa, mise en température, vérification du linge, courses de bienvenue, fleurs fraîches et transfert privé depuis l’aéroport de Málaga pour profiter de Mijas dès la première minute.</p>
+              </article>
+              <article>
+                <span>COORDINATION ARTISANS · 0 € DE MARGE</span>
+                <h3>Suivi de travaux &amp; entretien à distance</h3>
+                <p>Plomberie, climatisation, électricité, piscine ou jardinage : Solveig ouvre à des artisans locaux de confiance, supervise les interventions et vous transmet les devis réels sans aucun surcoût caché.</p>
+              </article>
+              <article>
+                <span>TABLE PRIVÉE · TRAITEUR HAUT DE GAMME</span>
+                <h3>Dîner de chef à domicile à La Cala de Mijas</h3>
+                <p>Anniversaire, dîner en famille ou réception entre amis : le Chef Dominique Hybord compose votre menu de saison, fait le marché et cuisine directement dans votre villa à Mijas, Calahonda ou Marbella avec service dédié.</p>
+              </article>
+              <article>
+                <span>CONCIERGERIE FRANCOPHONE 7J/7</span>
+                <h3>Golfs, tables &amp; expériences sur la Costa del Sol</h3>
+                <p>Une interlocutrice francophone et multilingue (FR · EN · ES · AR) pour réserver vos départs de golf (La Cala Resort, El Chaparral, Miraflores), vos tables, beach clubs, chauffeurs privés et sorties en mer.</p>
+              </article>
+            </div>
+          </section>
+        )}
+
         <section className="seo-process">
           <div className="seo-process-heading"><p className="seo-kicker">DU PREMIER ÉCHANGE À LA CONFIRMATION</p><h2>Une démarche simple,<br/><em>un cadre clair.</em></h2></div>
           <div className="seo-process-steps">{page.process.map((item, index) => <article key={item.title}><span>0{index + 1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></article>)}</div>

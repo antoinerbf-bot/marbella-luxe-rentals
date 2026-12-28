@@ -308,10 +308,50 @@
 .seo-territory-links a:hover {
   color: #a8795a;
 }
+.seo-about-usecases {
+  padding: 90px 12%;
+  background: #f5f1e9;
+}
+.seo-usecases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.seo-usecases-grid article {
+  background: #fbf8f2;
+  border: 1px solid #dcd3c4;
+  border-radius: 14px;
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+}
+.seo-usecases-grid article > span {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  color: #9b744c;
+}
+.seo-usecases-grid h3 {
+  font: 500 24px/1.12 'Cormorant Garamond', Georgia, serif;
+  margin: 10px 0 10px;
+  color: var(--sp-ink);
+}
+.seo-usecases-grid p {
+  font-size: 12px;
+  line-height: 1.82;
+  color: #63665e;
+  margin: 0;
+}
+@media (max-width: 1024px) {
+  .seo-usecases-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 @media (max-width: 850px) {
   .seo-about-pillars,
   .seo-about-territory,
-  .seo-about-chef {
+  .seo-about-chef,
+  .seo-about-usecases {
     padding: 68px 8%;
   }
   .seo-about-chef {
@@ -319,7 +359,8 @@
     gap: 36px;
   }
   .seo-pillars-grid,
-  .seo-territory-columns {
+  .seo-territory-columns,
+  .seo-usecases-grid {
     grid-template-columns: 1fr;
   }
 }
